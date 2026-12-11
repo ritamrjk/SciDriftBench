@@ -6,20 +6,16 @@
 
 ## Repository Structure
 
-```text
-SciDriftBench/
-├── README.md
-├── code/
-│   ├── run_scidrift_hf.py               # Multi-domain corpus generator, 8-round sequential editor, JSON extractor & normalizer
-│   ├── analyze_scidrift.py              # 10,000-iteration paper-level cluster bootstrap 95% CIs, Friedman & Wilcoxon tests
-│   └── run_full_inferential_stats.py    # Omnibus RM-ANOVA, Friedman, Holm-adjusted two-tailed & one-tailed contrasts
-├── data/
-│   ├── Summary_Model_Comparison.csv     # Aggregate model-level preservation and discrepancy metrics (N = 9,600 slots)
-│   ├── All_Evaluated_Slots.csv          # Complete 9,600 slot-level evaluations (30 papers x 8 revisions x 4 models x 10 fields)
-│   └── Candidate_Discrepancies_For_Audit.csv # All 3,863 non-exact discrepancy slots screened for Stage 2 manual verification
-└── figures/
-    └── Fig1_SciDrift_MultiModel_Analysis.pdf # Multi-panel visual summary of model failure modes, drift trajectories & field risk
-```
+# SciDriftBench: Longitudinal Metadata Preservation in Iterative LLM Scientific Editing
+
+**SciDriftBench** is a multi-domain, multi-model longitudinal evaluation dataset measuring experimental metadata preservation across $T = 8$ sequential LLM copy-editing rounds. Across $N = 30$ structured scientific manuscripts spanning **Cybersecurity**, **Biomedical Machine Learning**, and **NLP/Computer Vision**, and four open-weights LLM families (**Qwen2.5-7B-Instruct**, **Llama-3.1-8B-Instruct**, **Gemma-4-12B-it**, and **Phi-4**), the dataset captures $960$ sequentially edited manuscripts and $9,600$ ground-truth metadata slots.
+
+## Repository Contents
+
+* `Summary_Model_Comparison.csv`: Aggregate model-level preservation and discrepancy metrics across $9,600$ evaluated slots.
+* `All_Evaluated_Slots.csv`: Complete $9,600$ slot-level evaluations ($30$ papers $\times$ $8$ revisions $\times$ $4$ models $\times$ $10$ metadata fields).
+* `Candidate_Discrepancies_For_Audit.csv`: All $3,863$ non-exact discrepancy slots screened for Stage 2 manual verification.
+* `Fig1_SciDrift_MultiModel_Analysis.pdf`: Multi-panel visualization of model failure modes, longitudinal drift trajectories across Revisions 1–8, and metadata field vulnerability.
 
 ## Key Empirical Highlights
 
