@@ -1,4 +1,4 @@
-# SciDriftBench: Longitudinal Metadata Preservation in Iterative LLM Scientific Editing
+The Cost of Better Writing with LLMs: Evaluating Metadata Preservation During Iterative LLM-Assisted Manuscript Revision
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
