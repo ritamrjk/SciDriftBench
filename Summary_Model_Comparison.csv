@@ -1,0 +1,5 @@
+EditorModel,Total_Slots,Exact_Match,Exact_Match_Pct,Mutation_Count,Slot_Mutation_Rate_Pct,Equivalent_Count,Slot_Equivalent_Rate_Pct,Missing_Count,Slot_Missing_Rate_Pct,ExtFailure_Count,Slot_ExtFailure_Rate_Pct,Total_Discrepancies,Discrepancy_Mutation_Share_Pct
+Llama-3.1-8B-Instruct,2400,1508,62.83,31,1.29,646,26.92,215,8.96,0,0.0,892,3.48
+Qwen2.5-7B-Instruct,2400,1879,78.29,32,1.33,400,16.67,89,3.71,0,0.0,521,6.14
+gemma-4-12B-it,2400,1420,59.17,15,0.62,719,29.96,246,10.25,0,0.0,980,1.53
+phi-4,2400,930,38.75,32,1.33,301,12.54,1137,47.38,0,0.0,1470,2.18
